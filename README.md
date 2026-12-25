@@ -1,6 +1,6 @@
 # Fundamentos de Testing QA
 
-Workshop de Coderhouse completado el **25 de diciembre de 2026**. Este repositorio reúne el certificado, los trabajos del curso y el portfolio final de QA Tester.
+Workshop de Coderhouse completado en **2026**. Este repositorio reúne el certificado, los trabajos del curso y el portfolio final de QA Tester.
 
 ## Contenido
 
@@ -30,7 +30,7 @@ El resumen de una página para postulaciones está en [`portfolio/Resumen-1-pagi
 
 Pruebas funcionales de **búsqueda** y **carrito** en [Automation Exercise](https://automationexercise.com), un sitio público de práctica.
 
-- 10 casos ejecutados el 25/12/2026: 3 pasaron, 5 fallaron y 2 quedaron bloqueados.
+- 10 casos ejecutados en 2026: 3 pasaron, 5 fallaron y 2 quedaron bloqueados.
 - 5 bugs reportados, todos en estado Nuevo, con severidad, prioridad y capturas.
 - Sin defectos Blocker ni Critical. Recomendación condicionada: corregir antes BUG-004 (Enter no ejecuta la búsqueda) y BUG-002 (búsqueda sin resultados, sin mensaje).
 - Los casos de registro y recuperación de contraseña quedaron **diseñados y no ejecutados**: el sitio de práctica no permite preparar sus precondiciones.
